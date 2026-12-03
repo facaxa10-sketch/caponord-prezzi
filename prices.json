@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "prices": {
-  "IT": 1.942,
+  "IT": 1.912,
   "CH": 1.96,
   "DE": 1.964,
   "DK": 2.364,
@@ -14,15 +14,15 @@
   "PL": 1.308
  },
  "sources": {
-  "FI": "Bollettino UE via fuel-prices.eu",
-  "SE": "Bollettino UE via fuel-prices.eu",
-  "LV": "Bollettino UE via fuel-prices.eu",
-  "EE": "Bollettino UE via fuel-prices.eu",
-  "DK": "Bollettino UE via fuel-prices.eu",
+  "IT": "MIMIT media su 20323 impianti self",
   "PL": "Bollettino UE via fuel-prices.eu",
-  "LT": "Bollettino UE via fuel-prices.eu",
+  "LV": "Bollettino UE via fuel-prices.eu",
   "DE": "Bollettino UE via fuel-prices.eu",
-  "IT": "fuel-prices.eu (riserva, MIMIT KO)",
+  "DK": "Bollettino UE via fuel-prices.eu",
+  "LT": "Bollettino UE via fuel-prices.eu",
+  "SE": "Bollettino UE via fuel-prices.eu",
+  "EE": "Bollettino UE via fuel-prices.eu",
+  "FI": "Bollettino UE via fuel-prices.eu",
   "NO": "manuale (sito)",
   "CH": "manuale (sito)"
  },
